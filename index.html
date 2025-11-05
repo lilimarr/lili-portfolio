@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[#1f1f1f] min-h-screen flex text-white scroll-smooth">
+    <aside
+      id="sidebar"
+      class="hidden fixed w-60 h-100 bg-[#1b1b1b] border-2 border-gray-400 rounded-2xl text-white lg:flex flex-col p-5 space-y-6 transition-all duration-300 mt-40"
+    >
+      <h2 class="text-2xl font-bold"><span>😁</span> LILIMAR</h2>
+      <nav class="flex-1">
+        <ul class="space-y-2">
+          <li>
+            <a href="home" class="block p-2 rounded hover:bg-[#333] transition"
+              >Home
+            </a>
+          </li>
+          <li>
+            <a href="about" class="block p-2 rounded hover:bg-[#333] transition"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="resume"
+              class="block p-2 rounded hover:bg-[#333] transition"
+              >Resume</a
+            >
+          </li>
+          <li>
+            <a
+              href="portfolio"
+              class="block p-2 rounded hover:bg-[#333] transition"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a
+              href="services"
+              class="block p-2 rounded hover:bg-[#333] transition"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact"
+              class="block p-2 rounded hover:bg-[#333] transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- mobile side-bar  -->
+    <div
+      id="menuStuff"
+      class="hidden flex flex-col justify-center items-center min-w-[30vw] min-h-[90vh] rounded-lg px-10 shadow-md gap-8 lg:hidden bg-[1b1b1b] absolute z-50 right-0 top-16 py-6 transition-all duration-300 ease-in-out"
+    >
+      <nav class="flex-1">
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >Home
+            </a>
+          </li>
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >About</a
+            >
+          </li>
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >Resume</a
+            >
+          </li>
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <main class="flex-1 lg:ml-60 flex flex-col pt-6 space-y-30 lg:p-20">
+      <header class="flex lg:hidden p-4">
+        <div class="flex items-center">
+          <button id="menuBtn" class="text-white md:hidden">
+            <i class="fas fa-bars text-lg"></i>
+          </button>
+        </div>
+      </header>
+      <section
+        class="grid grid-cols-1 lg:grid-cols-2 justify-center items-center text-center vw-[80vw] lg:mt-20 px-4"
+      >
+        <div id="home">
+          <h1 class="text-white text-5xl font-bold">Lilian Nwaedozie</h1>
+
+          <p class="text-white text-2xl">
+            I am a <span id="changingText" class="font-bold underline"></span>
+          </p>
+          <p class="text-white mt-4 max-w-xl">
+            Passionate about creating exceptional digital experiences that blend
+            innovative design with functional development. Let's bring your
+            vision to life.
+          </p>
+          <button>
+            <a
+              href="#"
+              class="mt-6 inline-block bg-white text-black font-bold px-6 py-3 rounded-full hover:bg-[#333] transition"
+              >View my work</a
+            >
+          </button>
+          <button>
+            <a
+              href="#"
+              class="mt-6 inline-block bg-gray-600 text-white px-6 py-3 rounded-full hover:bg-[#333] transition"
+              >Get in touch
+            </a>
+          </button>
+        </div>
+        <div class="flex-1 flex justify-end items-center mt-10 lg:mt-0">
+          <img src="./images/lili.png" alt="" class="w-full px-10 md:px-40" />
+        </div>
+      </section>
+
+      <section
+        class="grid grid-cols-1 lg:grid-cols-2 justify-center items-center text-center px-4"
+      >
+        <div
+          class="relative bg-[#1e1e1e] rounded-3xl border-2 border-gray-400 p-8 w-full md:w-80 text-center shadow-lg"
+        >
+          <div class="flex justify-center">
+            <img
+              src="./images/lili.png"
+              alt="Profile"
+              class="w-28 h-28 rounded-full border-4 border-gray-700 ]"
+            />
+          </div>
+
+          <h2 class="text-white text-xl font-bold mt-4">Lilian Nwaedozie</h2>
+          <p class="text-gray-400 text-sm">
+            Creative Director & front-end Developer
+          </p>
+
+          <div class="mt-6 space-y-3">
+            <div
+              class="flex items-center justify-center gap-2 bg-[#2a2a2a] text-gray-200 rounded-lg py-2 hover:bg-[#333] transition"
+            >
+              <i class="fa-solid fa-envelope text-gray-400"></i>
+              <span>liliannwaedozie9@gmail.com</span>
+            </div>
+
+            <div
+              class="flex items-center justify-center gap-2 bg-[#2a2a2a] text-gray-200 rounded-lg py-2 hover:bg-[#333] transition"
+            >
+              <i class="fa-solid fa-phone text-gray-400"></i>
+              <span>+234 8076049784</span>
+            </div>
+            <div
+              class="flex items-center justify-center gap-2 bg-[#2a2a2a] text-gray-200 rounded-lg py-2 hover:bg-[#333] transition"
+            >
+              <i class="fa-solid fa-phone text-gray-400"></i>
+              <span>+234 8024725494</span>
+            </div>
+
+            <div
+              class="flex items-center justify-center gap-2 bg-[#2a2a2a] text-gray-200 rounded-lg py-2 hover:bg-[#333] transition"
+            >
+              <i class="fa-solid fa-location-dot text-gray-400"></i>
+              <span>Abuja, Nigeria</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="about">
+          <button>
+            <a
+              href="#"
+              class="inline-block bg-white text-black font-bold px-6 py-3 rounded-full hover:bg-[#333] transition mb-10 mt-5 lg:"
+              >Get to Know Me</a
+            >
+          </button>
+          <p>Passionate About Creating Digital Experiences</p>
+          <p class="mb-10">
+            I’m <span class="italic">Lilimar</span>, a frontend developer
+            passionate about creating elegant, user-friendly websites. I love
+            working with
+            <span class="font-semibold"
+              >HTML, CSS, Tailwind, and JavaScript</span
+            >
+            to bring ideas to life. Outside coding, I enjoy creativity, beauty,
+            and exploring new tech trends 💅🏾✨
+          </p>
+          <div
+            class="grid lg:grid-cols-3 gap-5 bg-[#2a2a2a] border-2 border-gray-500 p-6 mt-4"
+          >
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">100+</p>
+              <p class="text-gray-500 text-sm">Projects Finished</p>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">1+</p>
+              <p class="text-gray-500 text-sm">Years Experience</p>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">
+                90%<i class="bx bx-star"></i>
+              </p>
+              <p class="text-gray-500 text-sm">Client Satisfaction</p>
+            </div>
+          </div>
+          <div class="grid lg:grid-cols-2 gap-5 p-6 mt-4">
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">Specialization</p>
+              <p class="text-gray-500 text-sm">UI/UX Design & Development</p>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">Experience Level</p>
+              <p class="text-gray-500 text-sm">Senior Professional</p>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">
+                Education<i class="bx bx-star"></i>
+              </p>
+              <p class="text-gray-500 text-sm">Computer Science</p>
+            </div>
+            <div>
+              <p class="text-gray-400 text-2xl font-bold">
+                MIT Languages<i class="bx bx-star"></i>
+              </p>
+              <p class="text-gray-500 text-sm">English, Spanish,</p>
+            </div>
+          </div>
+          <div class="flex flex-1 gap-10">
+            <button>
+              <a
+                href="#"
+                class="mt-6 inline-block bg-white text-black font-bold px-6 py-3 rounded-2xl hover:bg-[#333] transition"
+                >Download Resume</a
+              >
+            </button>
+            <button>
+              <a
+                href="#"
+                class="mt-6 inline-block bg-gray-600 text-white px-6 py-3 rounded-2xl hover:bg-[#333] transition"
+                >Lets Talk
+              </a>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-[#1e1e1e] rounded-3xl shadow-gray-700/40 w-full text-center shadow-lg p-10"
+      >
+        <div class="p-6 rounded-lg shadow">
+          <h2 class="text-2xl">Front-end Development</h2>
+          <div class="mb-4">
+            <div class="flex justify-between mb-1">
+              <span class="font-medium text-white">HTML/CSS</span>
+              <span class="text-sm text-white">99%</span>
+            </div>
+            <div class="w-full bg-gray-700 rounded-full h-3">
+              <div class="bg-white h-3 rounded-full" style="width: 99%"></div>
+            </div>
+          </div>
+          <div class="mb-4">
+            <div class="flex justify-between mb-1">
+              <span class="font-medium">JavaScript</span>
+              <span class="text-sm">80%</span>
+            </div>
+            <div class="w-full bg-gray-100 rounded-full h-3">
+              <div class="bg-white h-3 rounded-full" style="width: 80%"></div>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <div class="flex justify-between mb-1">
+              <span class="font-medium">Tailwind</span>
+              <span class="text-sm">95%</span>
+            </div>
+            <div class="w-full bg-gray-100 rounded-full h-3">
+              <div class="bg-white h-3 rounded-full" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="mb-4">
+            <div class="flex justify-between mb-1">
+              <span class="font-medium">TypeScript</span>
+              <span class="text-sm">90%</span>
+            </div>
+            <div class="w-full bg-gray-100 rounded-full h-3">
+              <div class="bg-white h-3 rounded-full" style="width: 90%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- resume section  -->
+      <section class="bg-[#1f1f1f] text-white py-16 px-8" id="resume">
+        <h2
+          class="text-4xl font-bold text-center mb-5 border-b-4 border-gray-600 pb-2"
+        >
+          Resume
+        </h2>
+        <!-- professional section  -->
+        <div class="grid md:grid-cols-2">
+          <div
+            class="relative bg-[#1e1e1e] rounded-3xl shadow-lg shadow-gray-700/400 p-8 w-full lg:w-80 text-center"
+          >
+            <div class="flex justify-center">
+              <img
+                src="./images/lili.png"
+                alt="Profile"
+                class="w-28 h-28 rounded-2xl border-4 border-gray-700 ]"
+              />
+            </div>
+
+            <h2 class="text-white text-xl font-bold mt-4">Lilian Nwaedozie</h2>
+            <p class="text-gray-400 text-sm">
+              Driven software architect with expertise in developing scalable,
+              high-performance enterprise solutions. Passionate about leveraging
+              cutting-edge technologies to solve complex business challenges.
+            </p>
+            <p>Contact Information</p>
+
+            <div class="mt-6 space-y-3">
+              <div
+                class="flex items-center justify-center gap-2 text-gray-200 rounded-lg py-2"
+              >
+                <i class="fa-solid fa-envelope text-gray-400"></i>
+                <span>liliannwaedozie9@gmail.com</span>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-gray-200 rounded-lg py-2"
+              >
+                <i class="fa-solid fa-phone text-gray-400"></i>
+                <span>+234 8076049784</span>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-gray-200 rounded-lg py-2"
+              >
+                <i class="fa-solid fa-location-dot text-gray-400"></i>
+                <span>Abuja, Nigeria</span>
+              </div>
+              <div class="mb-4">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-white">HTML/CSS</span>
+                  <span class="text-sm text-white">99%</span>
+                </div>
+                <div class="w-full bg-gray-700 rounded-full h-3">
+                  <div
+                    class="bg-white h-3 rounded-full"
+                    style="width: 99%"
+                  ></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium">JavaScript</span>
+                  <span class="text-sm">80%</span>
+                </div>
+                <div class="w-full bg-gray-100 rounded-full h-3">
+                  <div
+                    class="bg-white h-3 rounded-full"
+                    style="width: 80%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium">Tailwind</span>
+                  <span class="text-sm">95%</span>
+                </div>
+                <div class="w-full bg-gray-100 rounded-full h-3">
+                  <div
+                    class="bg-white h-3 rounded-full"
+                    style="width: 95%"
+                  ></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium">TypeScript</span>
+                  <span class="text-sm">90%</span>
+                </div>
+                <div class="w-full bg-gray-100 rounded-full h-3">
+                  <div
+                    class="bg-white h-3 rounded-full"
+                    style="width: 90%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="max-w-5xl mx-auto">
+              <div class="gap-10">
+                <!-- Education -->
+                <div>
+                  <h3
+                    class="text-2xl font-semibold text-gray-200 mb-6 border-b-2 border-gray-700 inline-block"
+                  >
+                    Education
+                  </h3>
+
+                  <div class="mb-6">
+                    <h4 class="text-lg font-semibold">
+                      Master of Fine Arts & Graphic Design
+                    </h4>
+                    <p class="text-sm text-gray-400">
+                      Rochester Institute of Technology | 2015 - 2016
+                    </p>
+                    <p class="mt-2 text-gray-300">
+                      Qui deserunt veniam. Et sed aliquam labore tempore sed
+                      quisquam iusto autem sit. Ea vero voluptatum qui ut
+                      dignissimos deleniti nerada porti sand markend.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 class="text-lg font-semibold">
+                      Bachelor of Fine Arts & Graphic Design
+                    </h4>
+                    <p class="text-sm text-gray-400">
+                      Rochester Institute of Technology | 2010 - 2014
+                    </p>
+                    <p class="mt-2 text-gray-300">
+                      Qui deserunt veniam. Et sed aliquam labore tempore sed
+                      quisquam iusto autem sit. Ea vero voluptatum qui ut
+                      dignissimos deleniti nerada porti sand markend.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Professional Experience -->
+                <div>
+                  <h3
+                    class="text-2xl font-semibold text-gray-200 mb-6 border-b-2 border-gray-700 inline-block"
+                  >
+                    Professional Experience
+                  </h3>
+
+                  <div class="mb-6">
+                    <h4 class="text-lg font-semibold">
+                      Senior Graphic Design Specialist
+                    </h4>
+                    <p class="text-sm text-gray-400">
+                      Experion, New York | 2019 - Present
+                    </p>
+                    <p class="mt-2 text-gray-300">
+                      Qui deserunt veniam. Et sed aliquam labore tempore sed
+                      quisquam iusto autem sit. Ea vero voluptatum qui ut
+                      dignissimos deleniti nerada porti sand markend.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 class="text-lg font-semibold">
+                      Graphic Design Specialist
+                    </h4>
+                    <p class="text-sm text-gray-400">
+                      Stepping Stone Advertising, New York | 2017 - 2018
+                    </p>
+                    <p class="mt-2 text-gray-300">
+                      Qui deserunt veniam. Et sed aliquam labore tempore sed
+                      quisquam iusto autem sit. Ea vero voluptatum qui ut
+                      dignissimos deleniti nerada porti sand markend.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- porfolio section  -->
+      <section class="lg:min-h-screen flex justify-center p-10" id="portfolio">
+        <div class="max-w-7xl w-full grid md:grid-cols-[250px_1fr] gap-8">
+          <!-- Sidebar -->
+          <aside
+            class="bg-[#222222] rounded-2xl p-6 h-80 flex flex-col space-y-6"
+          >
+            <button
+              class="bg-gray-700 text-white font-semibold rounded-lg py-2 px-4 text-left"
+            >
+              All Projects
+            </button>
+            <button class="hover:text-gray-300 text-left">Photography</button>
+            <button class="hover:text-gray-300 text-left">Design</button>
+            <button class="hover:text-gray-300 text-left">Automotive</button>
+            <button class="hover:text-gray-300 text-left">Nature</button>
+          </aside>
+
+          <!-- Projects Grid -->
+          <section class="grid lg:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <a
+              href="your-project-link-1.html"
+              class="block rounded-2xl overflow-hidden"
+            >
+              <img
+                src="./images/easydesign.png"
+                alt="Cactus in orange pot"
+                class="object-cover w-full h-full transition-transform duration-300 hover:scale-105"
+              />
+            </a>
+
+            <!-- Project 2 -->
+            <a
+              href="your-project-link-2.html"
+              class="block rounded-2xl overflow-hidden"
+            >
+              <img
+                src="./images/easylink.png"
+                alt="Succulent in blue pot"
+                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+              />
+            </a>
+
+            <!-- Project 3 -->
+            <a
+              href="your-project-link-3.html"
+              class="block rounded-2xl overflow-hidden"
+            >
+              <img
+                src="./images/taste.png"
+                alt="Brush with flowers"
+                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+              />
+            </a>
+
+            <!-- Project 4 -->
+            <a
+              href="your-project-link-4.html"
+              class="block rounded-2xl overflow-hidden"
+            >
+              <img
+                src="./images/dash.png"
+                alt="Chair and plant"
+                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+              />
+            </a>
+          </section>
+        </div>
+      </section>
+      <!-- services section -->
+      <section class="p-10" id="services">
+        <h2 class="text-4xl font-bold text-center">services</h2>
+        <p class="text-xl text-center mt-4">
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+        <div class="grid md:grid-cols-2 mt-10 gap-10">
+          <div>
+            <p class="text-5xl font-bold">
+              Innovative business performance solutions
+            </p>
+          </div>
+          <div>
+            <p class="text-2xl">
+              Innovative business performance solutions We integrate
+              forward-thinking strategies, creative approaches, and
+              state-of-the-art technologies to deliver exceptional customer
+              experiences that drive growth and engage target markets.
+            </p>
+            <button>
+              <a
+                href="#"
+                class="mt-6 inline-block bg-white text-black font-bold px-6 py-3 rounded-2xl hover:bg-[#333] transition"
+                >View All Services</a
+              >
+            </button>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 mt-20">
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#222222] p-6 border-2 border-gray-500 mb-10">
+            <div
+              class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+            >
+              <span class="text-2xl text-gray-300">“</span>
+            </div>
+            <p class="mt-6 mb-6 text-gray-200">
+              Implementing innovative strategies has revolutionized our approach
+              to market challenges and competitive positioning.
+            </p>
+            <div class="flex items-center mt-4">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-10 h-10 rounded-full mr-3"
+                alt=""
+              />
+              <div>
+                <p class="font-semibold">Rachel Bennett</p>
+                <p class="text-sm text-gray-400">Strategy Director</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="h-screen flex justify-center p-10">
+        <div class="">
+          <h2 class="text-3xl font-bold text-center mb-10">
+            What Our Clients Say
+          </h2>
+
+          <!-- Masonry-like Grid -->
+          <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+            <!-- Card 1 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Implementing innovative strategies has revolutionized our
+                approach to market challenges and competitive positioning.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Rachel Bennett</p>
+                  <p class="text-sm text-gray-400">Strategy Director</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Exceptional service delivery and innovative solutions have
+                transformed our business operations, leading to remarkable
+                growth and enhanced customer satisfaction across all
+                touchpoints.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/32.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Daniel Morgan</p>
+                  <p class="text-sm text-gray-400">Chief Innovation Officer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Strategic partnership has enabled seamless digital
+                transformation and operational excellence.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/women/45.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Emma Thompson</p>
+                  <p class="text-sm text-gray-400">Digital Lead</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Professional expertise and dedication have significantly
+                improved our project delivery timelines and quality metrics.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/48.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Christopher Lee</p>
+                  <p class="text-sm text-gray-400">Technical Director</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Collaborative approach and industry expertise have
+                revolutionized our product development cycle, resulting in
+                faster time-to-market and increased customer engagement levels.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/33.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Nathan Brooks</p>
+                  <p class="text-sm text-gray-400">Technical Lead</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div
+              class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
+            >
+              <div
+                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+              >
+                <span class="text-2xl text-gray-300">“</span>
+              </div>
+              <p class="mt-6 mb-6 text-gray-200">
+                Innovative approach to user experience design has significantly
+                enhanced our platform's engagement metrics and customer
+                retention rates.
+              </p>
+              <div class="flex items-center mt-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/49.jpg"
+                  class="w-10 h-10 rounded-full mr-3"
+                  alt=""
+                />
+                <div>
+                  <p class="font-semibold">Nathan Brooks</p>
+                  <p class="text-sm text-gray-400">UX Director</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="lg:min-h-screen flex justify-center p-10" id="contact">
+        <div class="max-w-6xl w-full grid md:grid-cols-2 gap-10">
+          <!-- Left: Contact Info -->
+          <div
+            class="bg-[#f3f3f3] text-[#2d1c1c] rounded-2xl p-10 shadow-md mt-200 lg:mt-0"
+          >
+            <h2 class="text-3xl font-bold mb-4">Contact Info</h2>
+            <p class="text-gray-700 mb-8">
+              Praesent sapien massa, convallis a pellentesque nec, egestas non
+              nisi. Vestibulum ante ipsum primis.
+            </p>
+
+            <!-- Location -->
+            <div class="flex items-start mb-6">
+              <div
+                class="bg-[#e8dede] text-[#3b1f1f] w-12 h-12 flex items-center justify-center rounded-full mr-4"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 11c1.657 0 3-1.343 3-3S13.657 5 12 5 9 6.343 9 8s1.343 3 3 3z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 22s8-6.5 8-12a8 8 0 10-16 0c0 5.5 8 12 8 12z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-lg">Our Location</p>
+                <p class="text-gray-700">
+                  A108 Adam Street<br />New York, NY 535022
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start mb-6">
+              <div
+                class="bg-[#e8dede] text-[#3b1f1f] w-12 h-12 flex items-center justify-center rounded-full mr-4"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M3 5a2 2 0 012-2h1.28a2 2 0 011.95 1.56l.7 3.14a2 2 0 01-.57 1.84l-1.2 1.2a16 16 0 006.36 6.36l1.2-1.2a2 2 0 011.84-.57l3.14.7a2 2 0 011.56 1.95V19a2 2 0 01-2 2h-1C9.163 21 3 14.837 3 7V5z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-lg">Phone Number</p>
+                <p class="text-gray-700">
+                  +1 5589 55488 55<br />+1 6678 254445 41
+                </p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start">
+              <div
+                class="bg-[#e8dede] text-[#3b1f1f] w-12 h-12 flex items-center justify-center rounded-full mr-4"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M3 8l9 6 9-6m-18 8h18V8l-9 6-9-6v8z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-lg">Email Address</p>
+                <p class="text-gray-700">
+                  info@example.com<br />contact@example.com
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="bg-[#222222] rounded-2xl p-10 shadow-md">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <p class="text-gray-400 mb-8">
+              Praesent sapien massa, convallis a pellentesque nec, egestas non
+              nisi. Vestibulum ante ipsum primis.
+            </p>
+
+            <form class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  class="bg-[#2f2f2f] text-gray-200 w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#9c6c6c]"
+                />
+                <input
+                  type="email"
+                  placeholder="Your Email"
+                  class="bg-[#2f2f2f] text-gray-200 w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#9c6c6c]"
+                />
+              </div>
+
+              <input
+                type="text"
+                placeholder="Subject"
+                class="bg-[#2f2f2f] text-gray-200 w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#9c6c6c]"
+              />
+
+              <textarea
+                rows="5"
+                placeholder="Message"
+                class="bg-[#2f2f2f] text-gray-200 w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#9c6c6c]"
+              ></textarea>
+
+              <button
+                type="submit"
+                class="bg-[#f3f3f3] text-[#2d1c1c] font-semibold py-3 px-8 rounded-full hover:bg-[#e6e6e6] transition"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div
+          class="bg-[#1e1e1e] text-gray-400 text-center p-6 border-t border-gray-700"
+        >
+          &copy; 2025 lilyDev. All rights reserved.
+        </div>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
