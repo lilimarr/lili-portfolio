@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>liliportfolio</title>
     <link rel="stylesheet" href="./src/output.css" />
+    <link rel="icon" href="images/lili.png" type="image/x-icon" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -12,109 +13,149 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body class="bg-[#1f1f1f] min-h-screen flex text-white scroll-smooth">
     <aside
       id="sidebar"
-      class="hidden fixed w-60 h-100 bg-[#1b1b1b] border-2 border-gray-400 rounded-2xl text-white lg:flex flex-col p-5 space-y-6 transition-all duration-300 mt-40"
+      class="hidden fixed w-60 h-120 bg-[#1b1b1b] border-2 border-gray-400 rounded-2xl text-white lg:flex flex-col p-5 space-y-6 transition-all duration-300 mt-40"
     >
       <h2 class="text-2xl font-bold"><span>😁</span> LILIMAR</h2>
       <nav class="flex-1">
         <ul class="space-y-2">
-          <li>
-            <a href="home" class="block p-2 rounded hover:bg-[#333] transition"
+          <li class="flex items-center space-x-3">
+            <i class="ri-home-4-line"></i
+            ><a href="home" class="block p-2 rounded hover:bg-[#333] transition"
               >Home
             </a>
           </li>
-          <li>
-            <a href="about" class="block p-2 rounded hover:bg-[#333] transition"
+          <li class="flex items-center space-x-3">
+            <i class="ri-user-line"></i
+            ><a
+              href="about"
+              class="block p-2 rounded hover:bg-[#333] transition"
               >About</a
             >
           </li>
-          <li>
-            <a
+          <li class="flex items-center space-x-3">
+            <i class="ri-file-line"></i
+            ><a
               href="resume"
               class="block p-2 rounded hover:bg-[#333] transition"
               >Resume</a
             >
           </li>
-          <li>
-            <a
+          <li class="flex items-center space-x-3">
+            <i class="ri-gallery-line"></i
+            ><a
               href="portfolio"
               class="block p-2 rounded hover:bg-[#333] transition"
               >Portfolio</a
             >
           </li>
-          <li>
-            <a
+          <li class="flex items-center space-x-3">
+            <i class="ri-server-line"></i
+            ><a
               href="services"
               class="block p-2 rounded hover:bg-[#333] transition"
               >Services</a
             >
           </li>
-          <li>
-            <a
+          <li class="flex items-center space-x-3">
+            <i class="ri-mail-line"></i
+            ><a
               href="contact"
               class="block p-2 rounded hover:bg-[#333] transition"
               >Contact</a
             >
           </li>
         </ul>
+        <!-- Social Icons -->
+        <div
+          class="flex justify-center space-x-4 pt-4 border-t border-gray-700"
+        >
+          <!-- <i class="ri-twitter-x-fill text-xl"></i>
+          <i class="ri-facebook-fill text-xl"></i>
+          <i class="ri-instagram-fill text-xl"></i> -->
+          <div>
+            <a
+              href="https://www.linkedin.com/in/lilian-nwaedozie"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-white hover:text-gray-400 transition"
+            >
+              <i class="ri-linkedin-fill text-xl"></i>
+            </a>
+          </div>
+        </div>
       </nav>
     </aside>
 
     <!-- mobile side-bar  -->
     <div
       id="menuStuff"
-      class="hidden flex flex-col justify-center items-center min-w-[30vw] min-h-[90vh] rounded-lg px-10 shadow-md gap-8 lg:hidden bg-[1b1b1b] absolute z-50 right-0 top-16 py-6 transition-all duration-300 ease-in-out"
+      class="hidden flex flex-col fixed w-60 h-100 rounded-lg px-10 shadow-md gap-8 lg:hidden bg-black/70 backdrop-blur-sm border border-gray-400/50 absolute z-40 left-5 top-60 py-6 transition-all duration-300 ease-in-out"
     >
       <nav class="flex-1">
-        <ul class="space-y-2">
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >Home
-            </a>
+        <ul class="space-y-6">
+          <li class="flex items-center space-x-3">
+            <i class="ri-home-4-line"></i><a href="#">Home</a>
           </li>
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >About</a
-            >
+          <li class="flex items-center space-x-3">
+            <i class="ri-user-line"></i><a href="#">About</a>
           </li>
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >Resume</a
-            >
+          <li class="flex items-center space-x-3">
+            <i class="ri-file-line"></i><a href="#">Resume</a>
           </li>
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >Portfolio</a
-            >
+          <li class="flex items-center space-x-3">
+            <i class="ri-gallery-line"></i><a href="#">Portfolio</a>
           </li>
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >Services</a
-            >
+          <li class="flex items-center space-x-3">
+            <i class="ri-server-line"></i><a href="#">Services</a>
           </li>
-          <li>
-            <a href="#" class="block p-2 rounded hover:bg-[#333] transition"
-              >Contact</a
-            >
+          <li class="flex items-center space-x-3">
+            <i class="ri-mail-line"></i><a href="#">Contact</a>
           </li>
         </ul>
+        <!-- Social Icons -->
+        <div
+          class="flex justify-center space-x-4 pt-4 border-t border-gray-700"
+        >
+          <!-- <i class="ri-twitter-x-fill text-xl"></i>
+          <i class="ri-facebook-fill text-xl"></i>
+          <i class="ri-instagram-fill text-xl"></i> -->
+          <div>
+            <a
+              href="https://www.linkedin.com/in/lilian-nwaedozie"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-white hover:text-gray-400 transition"
+            >
+              <i class="ri-linkedin-fill text-xl"></i>
+            </a>
+          </div>
+        </div>
       </nav>
     </div>
-    <main class="flex-1 lg:ml-60 flex flex-col pt-6 space-y-30 lg:p-20">
-      <header class="flex lg:hidden p-4">
-        <div class="flex items-center">
-          <button id="menuBtn" class="text-white md:hidden">
-            <i class="fas fa-bars text-lg"></i>
-          </button>
-        </div>
+    <main
+      class="flex-1 lg:ml-60 flex flex-col pt-6 space-y-10 lg:space-y-30 lg:p-20 scroll-smooth"
+      id="home"
+    >
+      <header class="flex lg:hidden p-4 items-center justify-end">
+        <button id="menuBtn" class="text-white md:hidden">
+          <i class="fas fa-bars text-lg"></i>
+        </button>
       </header>
       <section
-        class="grid grid-cols-1 lg:grid-cols-2 justify-center items-center text-center vw-[80vw] lg:mt-20 px-4"
+        class="grid grid-cols-1 lg:grid-cols-2 justify-center items-center text-center vw-[80vw] mt-0 lg:mt-20 px-4"
+        data-aos="zoom-in-left"
+        data-aos-duration="1000"
       >
-        <div id="home">
+        <div id="">
           <h1 class="text-white text-5xl font-bold">Lilian Nwaedozie</h1>
 
           <p class="text-white text-2xl">
@@ -141,12 +182,19 @@
           </button>
         </div>
         <div class="flex-1 flex justify-end items-center mt-10 lg:mt-0">
-          <img src="./images/lili.png" alt="" class="w-full px-10 md:px-40" />
+          <img
+            src="./images/lili.png"
+            alt=""
+            class="w-full px-10 md:px-40"
+            data-aos="zoom-in-left"
+            data-duration="1000"
+          />
         </div>
       </section>
 
       <section
         class="grid grid-cols-1 lg:grid-cols-2 justify-center items-center text-center px-4"
+        id="about"
       >
         <div
           class="relative bg-[#1e1e1e] rounded-3xl border-2 border-gray-400 p-8 w-full md:w-80 text-center shadow-lg"
@@ -194,7 +242,7 @@
           </div>
         </div>
 
-        <div id="about">
+        <div id="about" data-aos="zoom-in-down" data-aos-duration="1000">
           <button>
             <a
               href="#"
@@ -204,7 +252,7 @@
           </button>
           <p>Passionate About Creating Digital Experiences</p>
           <p class="mb-10">
-            I’m <span class="italic">Lilimar</span>, a frontend developer
+            I’m <span class="italic">Lilian</span>, a frontend developer
             passionate about creating elegant, user-friendly websites. I love
             working with
             <span class="font-semibold"
@@ -268,7 +316,7 @@
             <button>
               <a
                 href="#"
-                class="mt-6 inline-block bg-gray-600 text-white px-6 py-3 rounded-2xl hover:bg-[#333] transition"
+                class="mt-6 inline-block bg-gray-600 text-white px-20 py-3 rounded-2xl hover:bg-[#333] transition"
                 >Lets Talk
               </a>
             </button>
@@ -278,55 +326,62 @@
 
       <section
         class="bg-[#1e1e1e] rounded-3xl shadow-gray-700/40 w-full text-center shadow-lg p-10"
+        data-aos="flip-up"
+        data-aos-duration="1000"
       >
         <div class="p-6 rounded-lg shadow">
           <h2 class="text-2xl">Front-end Development</h2>
           <div class="mb-4">
             <div class="flex justify-between mb-1">
               <span class="font-medium text-white">HTML/CSS</span>
-              <span class="text-sm text-white">99%</span>
+              <span class="text-sm text-white">100%</span>
             </div>
             <div class="w-full bg-gray-700 rounded-full h-3">
-              <div class="bg-white h-3 rounded-full" style="width: 99%"></div>
+              <div class="bg-white h-3 rounded-full" style="width: 100%"></div>
             </div>
           </div>
           <div class="mb-4">
             <div class="flex justify-between mb-1">
               <span class="font-medium">JavaScript</span>
-              <span class="text-sm">80%</span>
+              <span class="text-sm">100%</span>
             </div>
             <div class="w-full bg-gray-100 rounded-full h-3">
-              <div class="bg-white h-3 rounded-full" style="width: 80%"></div>
+              <div class="bg-white h-3 rounded-full" style="width: 100%"></div>
             </div>
           </div>
 
           <div class="mb-4">
             <div class="flex justify-between mb-1">
               <span class="font-medium">Tailwind</span>
-              <span class="text-sm">95%</span>
+              <span class="text-sm">100%</span>
             </div>
             <div class="w-full bg-gray-100 rounded-full h-3">
-              <div class="bg-white h-3 rounded-full" style="width: 95%"></div>
+              <div class="bg-white h-3 rounded-full" style="width: 100%"></div>
             </div>
           </div>
           <div class="mb-4">
             <div class="flex justify-between mb-1">
               <span class="font-medium">TypeScript</span>
-              <span class="text-sm">90%</span>
+              <span class="text-sm">100%</span>
             </div>
             <div class="w-full bg-gray-100 rounded-full h-3">
-              <div class="bg-white h-3 rounded-full" style="width: 90%"></div>
+              <div class="bg-white h-3 rounded-full" style="width: 100%"></div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- resume section  -->
-      <section class="bg-[#1f1f1f] text-white py-16 px-8" id="resume">
+      <section
+        class="bg-[#1f1f1f] text-white py-16 px-8"
+        id="resume"
+        data-aos="zoom-in-up"
+        data-aos-duration="1000"
+      >
         <h2
           class="text-4xl font-bold text-center mb-5 border-b-4 border-gray-600 pb-2"
         >
-          Resume
+          ⎯⎯ Resume ⎯⎯
         </h2>
         <!-- professional section  -->
         <div class="grid md:grid-cols-2">
@@ -373,24 +428,24 @@
               <div class="mb-4">
                 <div class="flex justify-between mb-1">
                   <span class="font-medium text-white">HTML/CSS</span>
-                  <span class="text-sm text-white">99%</span>
+                  <span class="text-sm text-white"></span>
                 </div>
                 <div class="w-full bg-gray-700 rounded-full h-3">
                   <div
                     class="bg-white h-3 rounded-full"
-                    style="width: 99%"
+                    style="width: 100%"
                   ></div>
                 </div>
               </div>
               <div class="mb-4">
                 <div class="flex justify-between mb-1">
                   <span class="font-medium">JavaScript</span>
-                  <span class="text-sm">80%</span>
+                  <span class="text-sm"></span>
                 </div>
                 <div class="w-full bg-gray-100 rounded-full h-3">
                   <div
                     class="bg-white h-3 rounded-full"
-                    style="width: 80%"
+                    style="width: 100%"
                   ></div>
                 </div>
               </div>
@@ -398,24 +453,24 @@
               <div class="mb-4">
                 <div class="flex justify-between mb-1">
                   <span class="font-medium">Tailwind</span>
-                  <span class="text-sm">95%</span>
+                  <span class="text-sm"></span>
                 </div>
                 <div class="w-full bg-gray-100 rounded-full h-3">
                   <div
                     class="bg-white h-3 rounded-full"
-                    style="width: 95%"
+                    style="width: 100%"
                   ></div>
                 </div>
               </div>
               <div class="mb-4">
                 <div class="flex justify-between mb-1">
                   <span class="font-medium">TypeScript</span>
-                  <span class="text-sm">90%</span>
+                  <span class="text-sm"></span>
                 </div>
                 <div class="w-full bg-gray-100 rounded-full h-3">
                   <div
                     class="bg-white h-3 rounded-full"
-                    style="width: 90%"
+                    style="width: 100%"
                   ></div>
                 </div>
               </div>
@@ -434,66 +489,126 @@
 
                   <div class="mb-6">
                     <h4 class="text-lg font-semibold">
-                      Master of Fine Arts & Graphic Design
+                      Bachelor of law (LL.B) University of Nigeria Nsukka
                     </h4>
                     <p class="text-sm text-gray-400">
-                      Rochester Institute of Technology | 2015 - 2016
-                    </p>
-                    <p class="mt-2 text-gray-300">
-                      Qui deserunt veniam. Et sed aliquam labore tempore sed
-                      quisquam iusto autem sit. Ea vero voluptatum qui ut
-                      dignissimos deleniti nerada porti sand markend.
+                      2018 – 2023 Enugu Nigeria
                     </p>
                   </div>
 
                   <div>
                     <h4 class="text-lg font-semibold">
-                      Bachelor of Fine Arts & Graphic Design
+                      Nigerian Institute of Chartered Arbitrators (NICArb)
                     </h4>
-                    <p class="text-sm text-gray-400">
-                      Rochester Institute of Technology | 2010 - 2014
-                    </p>
-                    <p class="mt-2 text-gray-300">
-                      Qui deserunt veniam. Et sed aliquam labore tempore sed
-                      quisquam iusto autem sit. Ea vero voluptatum qui ut
-                      dignissimos deleniti nerada porti sand markend.
-                    </p>
+                    <p class="text-sm text-gray-400">2024 Nigeria</p>
                   </div>
                 </div>
 
                 <!-- Professional Experience -->
                 <div>
+                  <div class="border-2 border-gray-600 mt-5"></div>
                   <h3
-                    class="text-2xl font-semibold text-gray-200 mb-6 border-b-2 border-gray-700 inline-block"
+                    class="text-2xl font-semibold text-gray-200 mb-6 border-b-2 border-gray-700 inline-block mt-5"
                   >
-                    Professional Experience
+                    Technical Skills
                   </h3>
 
                   <div class="mb-6">
-                    <h4 class="text-lg font-semibold">
-                      Senior Graphic Design Specialist
-                    </h4>
-                    <p class="text-sm text-gray-400">
-                      Experion, New York | 2019 - Present
-                    </p>
+                    <h4 class="text-lg font-semibold">Easytechltd</h4>
+
                     <p class="mt-2 text-gray-300">
-                      Qui deserunt veniam. Et sed aliquam labore tempore sed
-                      quisquam iusto autem sit. Ea vero voluptatum qui ut
-                      dignissimos deleniti nerada porti sand markend.
+                      The
+                      <a
+                        href="https://lilimarr.github.io/Easytechltd/"
+                        class="font-bold text-blue-500"
+                        >EasyTech Design</a
+                      >
+                      website features a sleek, futuristic dark-themed design
+                      with bold red accents that reflect innovation and
+                      technology. It emphasizes clarity, responsive layout, and
+                      intuitive navigation, guiding users through key sections
+                      with strong visuals and clear calls to action. The design
+                      showcases the brand’s focus on modern web solutions and
+                      forward-thinking digital experiences.
                     </p>
                   </div>
+                  <div class="border border-gray-600 mt-5"></div>
+                  <div class="mb-6 mt-5">
+                    <h4 class="text-lg font-semibold">Easylink design</h4>
 
-                  <div>
-                    <h4 class="text-lg font-semibold">
-                      Graphic Design Specialist
-                    </h4>
-                    <p class="text-sm text-gray-400">
-                      Stepping Stone Advertising, New York | 2017 - 2018
-                    </p>
                     <p class="mt-2 text-gray-300">
-                      Qui deserunt veniam. Et sed aliquam labore tempore sed
-                      quisquam iusto autem sit. Ea vero voluptatum qui ut
-                      dignissimos deleniti nerada porti sand markend.
+                      The
+                      <a
+                        href="https://lilimarr.github.io/Eassylink/"
+                        class="font-bold text-blue-500"
+                        >Easylink design</a
+                      >
+                      website design focuses on clarity, accessibility, and
+                      modern simplicity to convey global connectivity. Using a
+                      clean white layout with bold orange accents, it emphasizes
+                      energy, reliability, and innovation. The design integrates
+                      strong typography, intuitive navigation, and clear
+                      call-to-action buttons to enhance user engagement and
+                      brand trust.
+                    </p>
+                  </div>
+                  <div class="border border-gray-600 mt-5"></div>
+                  <div class="mb-6 mt-5">
+                    <h4 class="text-lg font-semibold">Dashboard</h4>
+
+                    <p class="mt-2 text-gray-300">
+                      The
+                      <a
+                        href="https://lilimarr.github.io/dashboard-lilian/"
+                        class="font-bold text-blue-500"
+                      >
+                        dashboard</a
+                      >
+                      features a clean, modern interface designed for clarity
+                      and ease of navigation. It uses a structured layout,
+                      vibrant accent colors, and data visualizations to present
+                      key metrics and project insights effectively. The design
+                      emphasizes usability, responsiveness, and a professional
+                      look across all devices. Built with HTML, CSS ,Tailwind &
+                      JavaScript
+                    </p>
+                  </div>
+                  <div class="border border-gray-600 mt-5"></div>
+                  <div class="mb-6 mt-5">
+                    <h4 class="text-lg font-semibold">The Weather App</h4>
+
+                    <p class="mt-2 text-gray-300">
+                      The
+                      <a
+                        href="https://lilimarr.github.io/weatherapp-lili/"
+                        class="font-bold text-blue-500"
+                        >weather app</a
+                      >
+                      features a sleek, minimalist interface that delivers
+                      real-time forecast insight at a glance. With bold
+                      typography, soft background imagery, and a streamlined
+                      search field, the design emphasizes clarity and ease of
+                      use across devices. It involves the use of API' s , Built
+                      with HTML, CSS , Javascript and Tailwind.
+                    </p>
+                  </div>
+                  <div class="border border-gray-600 mt-5"></div>
+                  <div class="mb-6 mt-5">
+                    <h4 class="text-lg font-semibold">PetitionIQ</h4>
+
+                    <p class="mt-2 text-gray-300">
+                      The
+                      <a
+                        href="https://lilimarr.github.io/petitioniq/"
+                        class="font-bold text-blue-500"
+                        >PetitionIQ</a
+                      >
+                      website features a modern, user-friendly design focused on
+                      engagement and clarity. It uses clean layouts, bold
+                      typography, and vibrant accents to highlight petitions and
+                      calls to action. The design emphasizes accessibility,
+                      responsiveness, and trust to encourage user participation.
+                      built with HTML & CS
                     </p>
                   </div>
                 </div>
@@ -504,8 +619,8 @@
       </section>
 
       <!-- porfolio section  -->
-      <section class="lg:min-h-screen flex justify-center p-10" id="portfolio">
-        <div class="max-w-7xl w-full grid md:grid-cols-[250px_1fr] gap-8">
+      <section class="flex justify-center p-10" id="portfolio">
+        <div class="w-full grid md:grid-cols-[250px_1fr] gap-8">
           <!-- Sidebar -->
           <aside
             class="bg-[#222222] rounded-2xl p-6 h-80 flex flex-col space-y-6"
@@ -515,81 +630,90 @@
             >
               All Projects
             </button>
-            <button class="hover:text-gray-300 text-left">Photography</button>
-            <button class="hover:text-gray-300 text-left">Design</button>
-            <button class="hover:text-gray-300 text-left">Automotive</button>
-            <button class="hover:text-gray-300 text-left">Nature</button>
           </aside>
 
           <!-- Projects Grid -->
-          <section class="grid lg:grid-cols-2 gap-8">
+          <section
+            class="grid lg:grid-cols-2 gap-8"
+            data-aos="flip-up"
+            data-aos-duration="1000"
+          >
             <!-- Project 1 -->
             <a
-              href="your-project-link-1.html"
+              href="https://lilimarr.github.io/Easytechltd/"
               class="block rounded-2xl overflow-hidden"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <img
                 src="./images/easydesign.png"
-                alt="Cactus in orange pot"
-                class="object-cover w-full h-full transition-transform duration-300 hover:scale-105"
+                alt="easytech"
+                class="object-cover w-full transition-transform duration-300 hover:scale-105"
               />
             </a>
 
             <!-- Project 2 -->
             <a
-              href="your-project-link-2.html"
+              href="https://lilimarr.github.io/Eassylink/"
               class="block rounded-2xl overflow-hidden"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <img
                 src="./images/easylink.png"
-                alt="Succulent in blue pot"
-                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+                alt="easylink"
+                class="w-full object-cover transition-transform duration-300 hover:scale-105"
               />
             </a>
 
             <!-- Project 3 -->
             <a
-              href="your-project-link-3.html"
+              href="https://lilimarr.github.io/tastefoods/"
               class="block rounded-2xl overflow-hidden"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <img
                 src="./images/taste.png"
-                alt="Brush with flowers"
-                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+                alt="food"
+                class="w-full object-cover transition-transform duration-300 hover:scale-105"
               />
             </a>
 
             <!-- Project 4 -->
             <a
-              href="your-project-link-4.html"
+              href="https://lilimarr.github.io/dashboard-lilian/"
               class="block rounded-2xl overflow-hidden"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <img
                 src="./images/dash.png"
-                alt="Chair and plant"
-                class="w-full h-72 object-cover transition-transform duration-300 hover:scale-105"
+                alt="dashboard"
+                class="object-cover transition-transform duration-300 hover:scale-105"
               />
             </a>
           </section>
         </div>
       </section>
       <!-- services section -->
-      <section class="p-10" id="services">
-        <h2 class="text-4xl font-bold text-center">services</h2>
-        <p class="text-xl text-center mt-4">
-          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
-          consectetur velit
-        </p>
+      <section
+        class="p-10"
+        id="services"
+        data-aos="zoom-in-up"
+        data-aos-duration="1000"
+      >
+        <h2 class="text-4xl font-bold text-center">⎯⎯ Services ⎯⎯</h2>
+
         <div class="grid md:grid-cols-2 mt-10 gap-10">
           <div>
-            <p class="text-5xl font-bold">
+            <p class="text-3xl font-bold">
               Innovative business performance solutions
             </p>
           </div>
           <div>
-            <p class="text-2xl">
-              Innovative business performance solutions We integrate
-              forward-thinking strategies, creative approaches, and
+            <p class="text-xl">
+              We integrate forward-thinking strategies, creative approaches, and
               state-of-the-art technologies to deliver exceptional customer
               experiences that drive growth and engage target markets.
             </p>
@@ -620,7 +744,14 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
@@ -642,7 +773,14 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
@@ -664,7 +802,14 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
@@ -686,7 +831,14 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
@@ -708,7 +860,14 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
@@ -730,21 +889,30 @@
                 alt=""
               />
               <div>
-                <p class="font-semibold">Rachel Bennett</p>
+                <a
+                  href="https://www.facebook.com/your-facebook-profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-white hover:text-gray-400 transition"
+                >
+                  Rachel Bennett
+                </a>
                 <p class="text-sm text-gray-400">Strategy Director</p>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section class="h-screen flex justify-center p-10">
+      <section class="hidden h-screen flex justify-center p-10">
         <div class="">
           <h2 class="text-3xl font-bold text-center mb-10">
             What Our Clients Say
           </h2>
 
           <!-- Masonry-like Grid -->
-          <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+          <div
+            class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 rounded-3xl shadow-gray-700/40 w-full text-center shadow-lg p-10 bg-[#1e1e1e]"
+          >
             <!-- Card 1 -->
             <div
               class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
@@ -804,7 +972,7 @@
               class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
             >
               <div
-                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+                class="absolute top-0 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
               >
                 <span class="text-2xl text-gray-300">“</span>
               </div>
@@ -856,7 +1024,7 @@
               class="bg-[#222222] p-6 rounded-2xl break-inside-avoid relative"
             >
               <div
-                class="absolute -top-3 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
+                class="absolute top-0 left-4 bg-gray-600 rounded-full w-8 h-8 flex items-center justify-center"
               >
                 <span class="text-2xl text-gray-300">“</span>
               </div>
@@ -907,11 +1075,13 @@
           </div>
         </div>
       </section>
-      <section class="lg:min-h-screen flex justify-center p-10" id="contact">
-        <div class="max-w-6xl w-full grid md:grid-cols-2 gap-10">
+      <section class="lg:min-h-screen flex justify-center px-10" id="contact">
+        <div class="max-w-6xl w-full grid md:grid-cols-2 gap-10 mt-5 lg:mt-10">
           <!-- Left: Contact Info -->
           <div
-            class="bg-[#f3f3f3] text-[#2d1c1c] rounded-2xl p-10 shadow-md mt-200 lg:mt-0"
+            class="bg-[#f3f3f3] text-[#2d1c1c] rounded-2xl p-10 shadow-md"
+            data-aos="flip-up"
+            data-aos-duration="1000"
           >
             <h2 class="text-3xl font-bold mb-4">Contact Info</h2>
             <p class="text-gray-700 mb-8">
@@ -1065,5 +1235,10 @@
     </main>
 
     <script src="./app.js"></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
   </body>
 </html>
