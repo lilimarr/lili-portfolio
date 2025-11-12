@@ -44,3 +44,4 @@ document.addEventListener("click", (event) => {
     icon.classList.add("fa-bars");
   }
 });
+document.getElementById("year").textContent = new Date().getFullYear();
